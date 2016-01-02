@@ -6,4 +6,9 @@ Minden regisztrált felhasználó feltölthet tartalmakat (cikkeket, képeket), 
 
 
 ## Rendszergazdák lehetőségei
+A rendszergazdák regisztrálhatnak új felhasználókat és kijelölhetnek moderátorokat. Cikkeket illeszthetnek a webhely főoldalához.
+
+A kiemelt rendszergazdák rendszergazdákat is kijelölhetnek, és kezelhetik az webhely alapbeállításait.
+
+
 ![Rendszergazdák Use Case Diagram](http://webfejlesztes.gtportal.eu/kepek/w3suli_kepek/W3suli_Use_Case_Diagram_rendszergazdak.png)
