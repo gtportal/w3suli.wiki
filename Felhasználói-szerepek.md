@@ -1,5 +1,7 @@
 # Felhasználói szerepek
 ## Felhasználók és moderátorok lehetőségei
+Minden regisztrált felhasználó feltölthet tartalmakat (cikkeket, képeket), de csak a moderátorok vagy rendszergazdák tehetik azokat más látogatók számára láthatóvá.
+
 ![Felhasználók Use Case Diagram](http://webfejlesztes.gtportal.eu/kepek/w3suli_kepek/W3suli_Use_Case_Diagram_felhasznalok_1.png)
 
 
