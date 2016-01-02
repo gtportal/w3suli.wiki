@@ -1,3 +1,7 @@
 # Felhasználói szerepek
+## Felhasználók és moderátorok lehetőségei
+![Felhasználók Use Case Diagram](http://webfejlesztes.gtportal.eu/kepek/w3suli_kepek/W3suli_Use_Case_Diagram_felhasznalok_1.png)
 
+
+## Rendszergazdák lehetőségei
 ![Rendszergazdák Use Case Diagram](http://webfejlesztes.gtportal.eu/kepek/w3suli_kepek/W3suli_Use_Case_Diagram_rendszergazdak.png)
