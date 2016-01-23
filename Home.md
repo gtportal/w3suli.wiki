@@ -4,7 +4,7 @@ A  W3 Suli projekt célja egy az iskolák igényeihez alkalmazkodó blog-motor e
 
 A projekt résztvevői a Budapesti Műszaki Szakképzési Centrum Egressy Gábor Két Tanítási Nyelvű Szakközépiskolájának tanulói.
 
-A W3 Suli középiskolai oktatáshoz készül, de szabadon letölthető és használható GNU General Public License v3 alatt, a forrásra mutató link elhelyezésével az oldalon.
+A W3 Suli középiskolai oktatáshoz készül, de szabadon letölthető és használható **GNU General Public License v3** alatt, a forrásra mutató link elhelyezésével az oldalon.
 
 A projekt a **Budapesti Műszaki Szakképzési Centrum Egressy Gábor Két Tanítási Nyelvű Szakközépiskolája** NTP-MTTD-15-0194 pályázata keretében valósúl meg, amelynek támogatói: 
 
