@@ -1,0 +1,1 @@
+A W3 Suli projekt működő változata megtekinthető weboldalán: [w3suli.hu](https://w3suli.hu/)
