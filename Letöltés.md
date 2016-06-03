@@ -1,0 +1,1 @@
+Az utolsó stabil verzió itt tölhtető le: [W3Suli.hu - A blogmotor letöltése](https://w3suli.hu/?f0=A_blog-motor_letoltese)
